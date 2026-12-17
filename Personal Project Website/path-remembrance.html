@@ -1,0 +1,275 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Path of Remembrance — Astral Express Data Bank (v4.7)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="bg-gif-layer" aria-hidden="true">
+      <img src="./background.gif" alt="" loading="eager" decoding="async" />
+      <div class="bg-gif-scrim"></div>
+    </div>
+
+    <header class="site-header">
+      <a href="./index.html" class="brand-logo">
+        <span class="star-emblem" aria-hidden="true">✦</span>
+        <span>ASTRAL <strong class="accent">DATA BANK</strong></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html#paths" class="nav-link">Character Archive</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="factionsBtn" aria-expanded="false" aria-controls="factionsMenu" onclick="toggleFactionsMenu(event)">
+            Factions ▾
+          </button>
+          <ul class="dropdown-menu" id="factionsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./astral-express.html">Astral Express</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./herta-space-station.html">Herta Space Station</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./genius-society.html">Genius Society</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./belobog.html">Belobog</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./xianzhou-alliance.html">Xianzhou Alliance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./stellaron-hunters.html">Stellaron Hunters</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./penacony.html">Penacony</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./amphoreus.html">Amphoreus</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./planarcadia.html">Planarcadia</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./ipc.html">Interastral Peace Corporation (IPC)</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./galaxy-rangers.html">Galaxy Rangers</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./others.html">Others</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="pathsBtn" aria-expanded="false" aria-controls="pathsMenu" onclick="togglePathsMenu(event)">
+            Remembrance ▾
+          </button>
+          <ul class="dropdown-menu" id="pathsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-destruction.html">Destruction</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-the-hunt.html">The Hunt</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-erudition.html">Erudition</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-harmony.html">Harmony</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-nihility.html">Nihility</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-preservation.html">Preservation</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-abundance.html">Abundance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-remembrance.html">Remembrance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-elation.html">Elation</a></li>
+          </ul>
+        </div>
+
+        <a href="./index.html#elements" class="nav-link">Elements</a>
+
+        <select id="themeSelect" onchange="setTheme(this.value)" class="theme-select" aria-label="Color Theme">
+          <option value="dark">Astral Night</option>
+          <option value="light">Herta Station</option>
+        </select>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-terminal">
+        <div class="hero-content">
+          <div class="telemetry-pill">
+            <span class="pulse-dot"></span>
+            AEON PATH CODEX // v4.7
+          </div>
+          <div class="hero-title-with-symbol">
+            <img src="assets/images/Remembrance_symbol.webp" alt="Path of Remembrance Symbol" class="path-symbol-hero" onerror="this.style.display='none';" />
+            <h1>Path of Remembrance</h1>
+          </div>
+          <p class="hero-lead">
+            Crystalline, reflective, and eternal—the Path of Remembrance preserves the memories of worlds destined for destruction so the universe may be reborn from recollection. In combat telemetry, Remembrance units summon independent Memosprites onto the field to fight alongside the squad.
+          </p>
+          <div class="hero-actions">
+            <a href="#codex" class="btn btn-primary">Path &amp; Aeon Lore</a>
+            <a href="#combat" class="btn btn-ghost">Combat Mechanics</a>
+          </div>
+        </div>
+
+        <aside class="telemetry-card" aria-label="Presiding Aeon Summary">
+          <div class="card-kicker">PRESIDING AEON</div>
+          <div class="aeon-artwork-frame">
+            <img src="assets/images/Aeon_Fuli.webp" alt="Fuli, Aeon of Remembrance" onerror="this.parentElement.style.display='none';" />
+          </div>
+          <h2>Fuli</h2>
+          <ul class="telemetry-list">
+            <li><span>Title</span><strong>The Pure Child of Anāsrava</strong></li>
+            <li><span>Medium</span><strong>Memoria &amp; Light Cones</strong></li>
+            <li><span>Emanators</span><strong>Memosnatchers / Garden Keepers</strong></li>
+            <li><span>Combat Role</span><strong>Memosprite Summoner / Hybrid DPS</strong></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="wiki-section" id="codex">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">COSMIC PHILOSOPHY &amp; LORE</span>
+            <h2>The Archive of Memoria</h2>
+          </div>
+        </div>
+
+        <div class="bento-paths">
+          <div class="path-box">
+            <h3>Ascension of Fuli</h3>
+            <p>
+              Manifesting as a towering figure composed of refracting crystal and pure Memoria, Fuli records every thought, event, and dying civilization across the cosmos. Should the universe ever succumb to Destruction or Nihility, Fuli's accumulated memories serve as the blueprint to reconstruct reality.
+            </p>
+            <p>
+              Even the Light Cones wielded by Trailblazers are distilled fragments of Remembrance technology.
+            </p>
+          </div>
+
+          <div class="path-box">
+            <h3>Core Philosophy &amp; Drive</h3>
+            <p>
+              Remembrance treasures memory as the true essence of existence—arguing that a world is only truly lost when no record of it remains. Pathstriders of Remembrance give tangible form to recollections, emotions, and past echoes.
+            </p>
+            <p>
+              In combat, those crystallized memories manifest as autonomous <strong>Memosprites</strong> that share the battlefield with their summoner.
+            </p>
+          </div>
+
+          <div class="path-box">
+            <h3>Factions &amp; Emanators</h3>
+            <p>
+              The <strong>Garden of Recollection</strong> sends Memokeepers across the stars—shedding their physical bodies to exist as pure memetic entities who collect and safeguard precious memories.
+            </p>
+            <p>
+              A radical splinter faction, the <strong>Memosnatchers</strong>, forcibly steals and alters memories in pursuit of Fuli's ultimate archive, while Amphoreus harbors deep ties to Remembrance's hidden records.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wiki-section" id="combat">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SYSTEM ARCHITECTURE</span>
+            <h2>Combat &amp; Universe Mechanics</h2>
+          </div>
+        </div>
+
+        <div class="bento-paths">
+          <div class="path-box">
+            <h3>Battlefield Role &amp; Memosprites</h3>
+            <p>
+              Remembrance units introduce <strong>Memosprites</strong>—dedicated summoned allies with their own HP bars, Speed, Action Order slots, and Memosprite Skills/Talents. The summoner carries a base aggro weight of <strong>100</strong>, while the Memosprite adds an extra targetable body on the field.
+            </p>
+            <p>
+              Because Memosprites count as active allies, they benefit from team-wide auras and expand squad action economy.
+            </p>
+          </div>
+
+          <div class="path-box">
+            <h3>Signature Kit Archetypes</h3>
+            <p>
+              Remembrance kits span support, sub-DPS, and main hypercarry roles: <strong>True DMG amplification</strong> (Mem), <strong>Joint Coordinated Attacks</strong> (Garmentmaker), <strong>HP-linked Dragon Summons</strong> (Netherwing), and team-wide Memosprite buffs.
+            </p>
+            <p>
+              Managing Memosprite uptime, HP thresholds, and synchronized turns with the summoner is central to maximizing Remembrance output.
+            </p>
+          </div>
+
+          <div class="path-box">
+            <h3>Simulated &amp; Divergent Universe</h3>
+            <p>
+              In Simulated and Divergent Universe modes, Remembrance blessings harness <strong>Dissociation</strong>—inflicting a crystalline Freeze state that deals massive percentage-based Ice/True damage when shattered—alongside Memosprite and Freeze-control synergies.
+            </p>
+            <p>
+              Path Resonance encases all enemies in crystal, locking down enemy turns while amplifying follow-up and Memosprite strikes.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wiki-section" id="roster">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">ARCHIVED PATHSTRIDERS</span>
+            <h2>Playable Remembrance Characters</h2>
+          </div>
+        </div>
+
+        <div class="path-box">
+          <p class="roster-intro">
+            Playable units aligned with the Path of Remembrance across your faction directories (sorted alphabetically):
+          </p>
+          <div class="filter-bar roster-chip-list">
+            <a href="./amphoreus.html" class="filter-btn roster-chip" aria-label="Aglaea — Remembrance, Lightning, 5-star">
+              <img src="assets/images/Remembrance_symbol.webp" alt="Remembrance" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Aglaea</span>
+              <span class="roster-chip-meta">(Lightning • 5★)</span>
+            </a>
+
+            <a href="./amphoreus.html" class="filter-btn roster-chip" aria-label="Castorice — Remembrance, Quantum, 5-star">
+              <img src="assets/images/Remembrance_symbol.webp" alt="Remembrance" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Castorice</span>
+              <span class="roster-chip-meta">(Quantum • 5★)</span>
+            </a>
+
+            <a href="./amphoreus.html" class="filter-btn roster-chip" aria-label="Cyrene — Remembrance, Ice, 5-star">
+              <img src="assets/images/Remembrance_symbol.webp" alt="Remembrance" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Cyrene</span>
+              <span class="roster-chip-meta">(Ice • 5★)</span>
+            </a>
+
+            <a href="./amphoreus.html" class="filter-btn roster-chip" aria-label="Evernight — Remembrance, Ice, 5-star">
+              <img src="assets/images/Remembrance_symbol.webp" alt="Remembrance" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Evernight</span>
+              <span class="roster-chip-meta">(Ice • 5★)</span>
+            </a>
+
+            <a href="./amphoreus.html" class="filter-btn roster-chip" aria-label="Hyacine — Remembrance, Wind, 5-star">
+              <img src="assets/images/Remembrance_symbol.webp" alt="Remembrance" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Hyacine</span>
+              <span class="roster-chip-meta">(Wind • 5★)</span>
+            </a>
+
+            <a href="./astral-express.html" class="filter-btn roster-chip" aria-label="Trailblazer (Remembrance) — Remembrance, Ice, 5-star">
+              <img src="assets/images/Remembrance_symbol.webp" alt="Remembrance" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Trailblazer (Remembrance)</span>
+              <span class="roster-chip-meta">(Ice • 5★)</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="audio-dock" aria-label="Background Music Volume">
+      <audio id="bgMusic" autoplay loop preload="auto"><source src="./background_music.mp3" type="audio/mpeg" /></audio>
+      <span class="audio-label">♪ BGM</span>
+      <label class="volume-wrap"><span class="sr-only">Music Volume</span><input type="range" id="musicVolume" min="0" max="1" step="0.05" value="0.45" oninput="setMusicVolume(this.value)" /></label>
+    </aside>
+
+    <footer class="site-footer">
+      <p><strong>Astral Express Data Bank</strong> — Path of Remembrance Codex (Version 4.7)</p>
+    </footer>
+
+    <script>
+      function setTheme(t) { t === 'dark' ? document.documentElement.removeAttribute('data-theme') : document.documentElement.setAttribute('data-theme', t); localStorage.setItem('hsr-wiki-theme', t); }
+      (function () { const s = localStorage.getItem('hsr-wiki-theme') || 'dark'; document.getElementById('themeSelect').value = s; setTheme(s); })();
+      function closeAllMenusExcept(keepId) { [{ menuId: 'factionsMenu', btnId: 'factionsBtn' }, { menuId: 'pathsMenu', btnId: 'pathsBtn' }].forEach(({ menuId, btnId }) => { if (menuId !== keepId) { document.getElementById(menuId)?.classList.remove('open'); document.getElementById(btnId)?.setAttribute('aria-expanded', 'false'); } }); }
+      function toggleFactionsMenu(e) { e.stopPropagation(); closeAllMenusExcept('factionsMenu'); const m = document.getElementById('factionsMenu'), b = document.getElementById('factionsBtn'); b.setAttribute('aria-expanded', String(m.classList.toggle('open'))); }
+      function togglePathsMenu(e) { e.stopPropagation(); closeAllMenusExcept('pathsMenu'); const m = document.getElementById('pathsMenu'), b = document.getElementById('pathsBtn'); b.setAttribute('aria-expanded', String(m.classList.toggle('open'))); }
+      document.addEventListener('click', (e) => { if (!e.target.closest('.nav-dropdown')) closeAllMenusExcept(null); });
+      const audioEl = document.getElementById('bgMusic'), volumeSlider = document.getElementById('musicVolume');
+      if (audioEl && volumeSlider) {
+        const v = localStorage.getItem('hsr-music-volume') ?? '0.45'; volumeSlider.value = v; audioEl.volume = Number(v);
+        const t = sessionStorage.getItem('hsr-music-time'); if (t) audioEl.addEventListener('loadedmetadata', () => { audioEl.currentTime = Number(t); }, { once: true });
+        const play = () => audioEl.play().catch(() => {}); play();
+        document.addEventListener('pointerdown', play, { once: true }); document.addEventListener('keydown', play, { once: true });
+        window.addEventListener('beforeunload', () => sessionStorage.setItem('hsr-music-time', String(audioEl.currentTime || 0)));
+      }
+      function setMusicVolume(v) { if (audioEl) { audioEl.volume = Number(v); localStorage.setItem('hsr-music-volume', String(v)); } }
+    </script>
+  </body>
+</html>
