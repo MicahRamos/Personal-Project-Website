@@ -1,0 +1,377 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astral Express Data Bank — Honkai: Star Rail v4.7 Character Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="bg-gif-layer" aria-hidden="true">
+      <img src="./background.gif" alt="" loading="eager" decoding="async" />
+      <div class="bg-gif-scrim"></div>
+    </div>
+
+    <header class="site-header">
+      <a href="./index.html" class="brand-logo">
+        <span class="star-emblem" aria-hidden="true">✦</span>
+        <span>ASTRAL <strong class="accent">DATA BANK</strong></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html#paths" class="nav-link">Character Archive</a>
+
+        <div class="nav-dropdown">
+          <button
+            type="button"
+            class="nav-link dropdown-toggle"
+            id="factionsBtn"
+            aria-expanded="false"
+            aria-controls="factionsMenu"
+            onclick="toggleFactionsMenu(event)"
+          >
+            Factions ▾
+          </button>
+          <ul class="dropdown-menu" id="factionsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./astral-express.html">Astral Express</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./herta-space-station.html">Herta Space Station</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./genius-society.html">Genius Society</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./belobog.html">Belobog</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./xianzhou-alliance.html">Xianzhou Alliance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./stellaron-hunters.html">Stellaron Hunters</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./penacony.html">Penacony</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./amphoreus.html">Amphoreus</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./planarcadia.html">Planarcadia</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./ipc.html">Interastral Peace Corporation (IPC)</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./galaxy-rangers.html">Galaxy Rangers</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./others.html">Others</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-dropdown">
+          <button
+            type="button"
+            class="nav-link dropdown-toggle"
+            id="pathsBtn"
+            aria-expanded="false"
+            aria-controls="pathsMenu"
+            onclick="togglePathsMenu(event)"
+          >
+            Paths ▾
+          </button>
+          <ul class="dropdown-menu" id="pathsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-destruction.html">Destruction</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-the-hunt.html">The Hunt</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-erudition.html">Erudition</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-harmony.html">Harmony</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-nihility.html">Nihility</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-preservation.html">Preservation</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-abundance.html">Abundance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-remembrance.html">Remembrance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-elation.html">Elation</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-dropdown">
+          <button
+            type="button"
+            class="nav-link dropdown-toggle"
+            id="elementsBtn"
+            aria-expanded="false"
+            aria-controls="elementsMenu"
+            onclick="toggleElementsMenu(event)"
+          >
+            Elements ▾
+          </button>
+          <ul class="dropdown-menu" id="elementsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-physical.html">Physical</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-fire.html">Fire</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-ice.html">Ice</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-lightning.html">Lightning</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-wind.html">Wind</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-quantum.html">Quantum</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-imaginary.html">Imaginary</a></li>
+          </ul>
+        </div>
+
+        <select id="themeSelect" onchange="setTheme(this.value)" class="theme-select" aria-label="Color Theme">
+          <option value="dark">Astral Night</option>
+          <option value="light">Herta Station</option>
+        </select>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-terminal">
+        <div class="hero-content">
+          <div class="telemetry-pill">
+            <span class="pulse-dot"></span>
+            INTERASTRAL TELEMETRY // v4.7 ONLINE
+          </div>
+          <h1>Trailblazer Character Archive</h1>
+          <p class="hero-lead">
+            Explore synchronized combat records, Aeon Path alignments, combat elements, and faction dossiers across the cosmos from aboard the Astral Express.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" onclick="openFactionsMenuFromHero(event)">Explore Factions</button>
+            <a href="#paths" class="btn btn-ghost">Paths &amp; Elements</a>
+          </div>
+        </div>
+
+        <aside class="telemetry-card" aria-label="Express Status">
+          <div class="card-kicker">EXPRESS ROUTE</div>
+          <h2>Current Coordinates</h2>
+          <ul class="telemetry-list">
+            <li><span>Destination</span><strong>Planarcadia / Astropolis</strong></li>
+            <li><span>Playable Paths</span><strong>9 Aeon Alignments</strong></li>
+            <li><span>Archive Sync</span><strong>v4.7 Verified</strong></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="wiki-section" id="paths">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">AEON ALIGNMENTS</span>
+            <h2>Paths Overview (All 9 Playable Paths)</h2>
+          </div>
+        </div>
+
+        <div class="bento-paths">
+          <a href="./path-destruction.html" class="path-box" style="text-decoration:none;">
+            <h3>
+              <img src="assets/images/Destruction_symbol.webp" alt="Destruction Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Destruction →</span>
+            </h3>
+            <p>Frontline damage dealers balancing high single-target and blast output with strong personal survivability.</p>
+          </a>
+          <a href="./path-the-hunt.html" class="path-box" style="text-decoration:none;">
+            <h3>
+              <img src="assets/images/The_Hunt_symbol.webp" alt="The Hunt Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>The Hunt →</span>
+            </h3>
+            <p>High-speed single-target specialists built around burst follow-ups and precision eliminations.</p>
+          </a>
+          <a href="./path-erudition.html" class="path-box" style="text-decoration:none;">
+            <h3>
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Erudition →</span>
+            </h3>
+            <p>Multi-target specialists excelling at AoE wave clear, follow-up sweeps, and sustained crowd damage.</p>
+          </a>
+          <a href="./path-harmony.html" class="path-box" style="text-decoration:none;">
+            <h3>
+              <img src="assets/images/Harmony_symbol.webp" alt="Harmony Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Harmony →</span>
+            </h3>
+            <p>Tactical buffers who manipulate turn order, action advance, speed, and team-wide damage multipliers.</p>
+          </a>
+          <a href="./path-nihility.html" class="path-box" style="text-decoration:none;">
+            <h3>
+              <img src="assets/images/Nihility_symbol.webp" alt="Nihility Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Nihility →</span>
+            </h3>
+            <p>Debuffers and Damage-over-Time specialists who weaken enemy defenses and trigger status detonations.</p>
+          </a>
+          <a href="./path-preservation.html" class="path-box" style="text-decoration:none;">
+            <h3>
+              <img src="assets/images/Preservation_symbol.webp" alt="Preservation Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Preservation →</span>
+            </h3>
+            <p>Defensive anchors protecting allies through damage mitigation, shields, and aggro control.</p>
+          </a>
+          <a href="./path-abundance.html" class="path-box" style="text-decoration:none;">
+            <h3>
+              <img src="assets/images/Abundance_symbol.webp" alt="Abundance Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Abundance →</span>
+            </h3>
+            <p>Dedicated healers who restore ally HP, cleanse debuffs, and sustain parties through prolonged battles.</p>
+          </a>
+          <a href="./path-remembrance.html" class="path-box" style="text-decoration:none;">
+            <h3>
+              <img src="assets/images/Remembrance_symbol.webp" alt="Remembrance Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Remembrance →</span>
+            </h3>
+            <p>Memosprite-focused pathstriders who summon independent spirits and amplify team damage.</p>
+          </a>
+          <a href="./path-elation.html" class="path-box" style="text-decoration:none;">
+            <h3>
+              <img src="assets/images/Elation_symbol.webp" alt="Elation Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Elation →</span>
+            </h3>
+            <p>Chaotic playmakers who build stacks, manage Skill Points, and synergize with Aha's battle mechanics.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="wiki-section" id="elements">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">COMBAT AFFINITIES</span>
+            <h2>Elements Overview</h2>
+          </div>
+        </div>
+
+        <div class="bento-paths">
+          <div class="path-box">
+            <h3>
+              <img src="assets/images/Type_Physical.webp" alt="Physical Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Physical</span>
+            </h3>
+            <p>Applies Bleed Damage-over-Time on Weakness Break, scaling with enemy Max HP.</p>
+          </div>
+          <div class="path-box">
+            <h3>
+              <img src="assets/images/Type_Fire.webp" alt="Fire Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Fire</span>
+            </h3>
+            <p>Applies Burn Damage-over-Time on Weakness Break and pairs directly with high-break damage setups.</p>
+          </div>
+          <div class="path-box">
+            <h3>
+              <img src="assets/images/Type_Ice.webp" alt="Ice Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Ice</span>
+            </h3>
+            <p>Applies Freeze on Weakness Break, skipping enemy actions and dealing additional Ice break damage.</p>
+          </div>
+          <div class="path-box">
+            <h3>
+              <img src="assets/images/Type_Lightning.webp" alt="Lightning Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Lightning</span>
+            </h3>
+            <p>Applies Shock Damage-over-Time on Weakness Break, dealing burst lightning damage at the start of enemy turns.</p>
+          </div>
+          <div class="path-box">
+            <h3>
+              <img src="assets/images/Type_Wind.webp" alt="Wind Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Wind</span>
+            </h3>
+            <p>Applies Wind Shear stacks on Weakness Break for high-tempo single-target or multi-stack damage.</p>
+          </div>
+          <div class="path-box">
+            <h3>
+              <img src="assets/images/Type_Quantum.webp" alt="Quantum Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Quantum</span>
+            </h3>
+            <p>Applies Entanglement on Weakness Break, delaying enemy actions and detonating extra damage on hits.</p>
+          </div>
+          <div class="path-box">
+            <h3>
+              <img src="assets/images/Type_Imaginary.webp" alt="Imaginary Symbol" class="path-symbol-inline" onerror="this.style.display='none';" />
+              <span>Imaginary</span>
+            </h3>
+            <p>Applies Imprisonment on Weakness Break, delaying enemy actions and reducing target Speed.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="audio-dock" aria-label="Background Music Volume">
+      <audio id="bgMusic" autoplay loop preload="auto"><source src="./background_music.mp3" type="audio/mpeg" /></audio>
+      <span class="audio-label">♪ BGM</span>
+      <label class="volume-wrap"><span class="sr-only">Music Volume</span><input type="range" id="musicVolume" min="0" max="1" step="0.05" value="0.45" oninput="setMusicVolume(this.value)" /></label>
+    </aside>
+
+    <footer class="site-footer">
+      <p><strong>Astral Express Data Bank</strong> — Trailblazer Archive Interface (Version 4.7)</p>
+      <p class="footer-sub">Built with modular CSS tokens, responsive bento grids, and accessible motion controls.</p>
+    </footer>
+
+    <script>
+      function setTheme(t) {
+        if (t === 'dark') document.documentElement.removeAttribute('data-theme');
+        else document.documentElement.setAttribute('data-theme', t);
+        localStorage.setItem('hsr-wiki-theme', t);
+      }
+      (function initTheme() {
+        const saved = localStorage.getItem('hsr-wiki-theme') || 'dark';
+        const select = document.getElementById('themeSelect');
+        if (select) select.value = saved;
+        if (saved === 'dark') document.documentElement.removeAttribute('data-theme');
+        else document.documentElement.setAttribute('data-theme', saved);
+      })();
+
+      function closeAllMenusExcept(keepId) {
+        [
+          { menuId: 'factionsMenu', btnId: 'factionsBtn' },
+          { menuId: 'pathsMenu', btnId: 'pathsBtn' },
+          { menuId: 'elementsMenu', btnId: 'elementsBtn' }
+        ].forEach(({ menuId, btnId }) => {
+          if (menuId !== keepId) {
+            document.getElementById(menuId)?.classList.remove('open');
+            document.getElementById(btnId)?.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      function toggleFactionsMenu(event) {
+        event.stopPropagation();
+        closeAllMenusExcept('factionsMenu');
+        const menu = document.getElementById('factionsMenu');
+        const btn = document.getElementById('factionsBtn');
+        const isOpen = menu.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(isOpen));
+      }
+      function togglePathsMenu(event) {
+        event.stopPropagation();
+        closeAllMenusExcept('pathsMenu');
+        const menu = document.getElementById('pathsMenu');
+        const btn = document.getElementById('pathsBtn');
+        const isOpen = menu.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(isOpen));
+      }
+      function toggleElementsMenu(event) {
+        event.stopPropagation();
+        closeAllMenusExcept('elementsMenu');
+        const menu = document.getElementById('elementsMenu');
+        const btn = document.getElementById('elementsBtn');
+        const isOpen = menu.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(isOpen));
+      }
+      function openFactionsMenuFromHero(event) {
+        event.stopPropagation();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        closeAllMenusExcept('factionsMenu');
+        const menu = document.getElementById('factionsMenu');
+        const btn = document.getElementById('factionsBtn');
+        if (menu && btn) {
+          menu.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      }
+      document.addEventListener('click', (event) => {
+        if (!event.target.closest('.nav-dropdown')) {
+          closeAllMenusExcept(null);
+        }
+      });
+
+      const audioEl = document.getElementById('bgMusic');
+      const volumeSlider = document.getElementById('musicVolume');
+      if (audioEl && volumeSlider) {
+        const savedVol = localStorage.getItem('hsr-music-volume') ?? '0.45';
+        volumeSlider.value = savedVol;
+        audioEl.volume = Number(savedVol);
+        const savedTime = sessionStorage.getItem('hsr-music-time');
+        if (savedTime) {
+          audioEl.addEventListener('loadedmetadata', () => { audioEl.currentTime = Number(savedTime); }, { once: true });
+        }
+        const startPlayback = () => { audioEl.play().catch(() => {}); };
+        startPlayback();
+        document.addEventListener('pointerdown', startPlayback, { once: true });
+        document.addEventListener('keydown', startPlayback, { once: true });
+        window.addEventListener('beforeunload', () => { sessionStorage.setItem('hsr-music-time', String(audioEl.currentTime || 0)); });
+      }
+      function setMusicVolume(val) {
+        if (!audioEl) return;
+        audioEl.volume = Number(val);
+        localStorage.setItem('hsr-music-volume', String(val));
+      }
+    </script>
+  </body>
+</html>

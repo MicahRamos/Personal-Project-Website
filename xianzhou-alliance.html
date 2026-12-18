@@ -1,0 +1,419 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xianzhou Alliance — Astral Express Data Bank (v4.7)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      .char-card-link {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .char-card-link:focus-visible {
+        outline: 2px solid var(--accent, #f2b84b);
+        outline-offset: 2px;
+        border-radius: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg-gif-layer" aria-hidden="true">
+      <img src="./background.gif" alt="" loading="eager" decoding="async" />
+      <div class="bg-gif-scrim"></div>
+    </div>
+
+    <header class="site-header">
+      <a href="./index.html" class="brand-logo"><span class="star-emblem" aria-hidden="true">✦</span><span>ASTRAL <strong class="accent">DATA BANK</strong></span></a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html#archive" class="nav-link">Character Archive</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="factionsBtn" aria-expanded="false" aria-controls="factionsMenu" onclick="toggleFactionsMenu(event)">
+            Xianzhou Alliance ▾
+          </button>
+          <ul class="dropdown-menu" id="factionsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./astral-express.html">Astral Express</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./herta-space-station.html">Herta Space Station</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./genius-society.html">Genius Society</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./xianzhou-alliance.html">Xianzhou Alliance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./stellaron-hunters.html">Stellaron Hunters</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./penacony.html">Penacony</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./amphoreus.html">Amphoreus</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./planarcadia.html">Planarcadia</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./ipc.html">Interastral Peace Corporation (IPC)</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./galaxy-rangers.html">Galaxy Rangers</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./others.html">Others</a></li>
+          </ul>
+        </div>
+        <a href="./index.html#paths" class="nav-link">Paths</a>
+        <a href="./index.html#elements" class="nav-link">Elements</a>
+        <select id="themeSelect" onchange="setTheme(this.value)" class="theme-select" aria-label="Color Theme">
+          <option value="dark">Astral Night</option>
+          <option value="light">Herta Station</option>
+        </select>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="wiki-section" style="padding-top:3rem;">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">FACTION DIRECTORY // v4.7</span>
+            <h2>Xianzhou Alliance Playable Characters</h2>
+          </div>
+
+          <div class="filters-stack">
+            <div class="filter-row">
+              <span class="filter-label">Paths:</span>
+              <div class="filter-bar">
+                <button class="filter-btn active" data-path="all" onclick="setPathFilter('all', this)">All Paths</button>
+                <button class="filter-btn" data-path="Destruction" onclick="setPathFilter('Destruction', this)">Destruction</button>
+                <button class="filter-btn" data-path="The Hunt" onclick="setPathFilter('The Hunt', this)">The Hunt</button>
+                <button class="filter-btn" data-path="Erudition" onclick="setPathFilter('Erudition', this)">Erudition</button>
+                <button class="filter-btn" data-path="Harmony" onclick="setPathFilter('Harmony', this)">Harmony</button>
+                <button class="filter-btn" data-path="Nihility" onclick="setPathFilter('Nihility', this)">Nihility</button>
+                <button class="filter-btn" data-path="Preservation" onclick="setPathFilter('Preservation', this)">Preservation</button>
+                <button class="filter-btn" data-path="Abundance" onclick="setPathFilter('Abundance', this)">Abundance</button>
+                <button class="filter-btn" data-path="Elation" onclick="setPathFilter('Elation', this)">Elation</button>
+              </div>
+            </div>
+            <div class="filter-row">
+              <span class="filter-label">Elements:</span>
+              <div class="filter-bar">
+                <button class="filter-btn active" data-element="all" onclick="setElementFilter('all', this)">All Elements</button>
+                <button class="filter-btn" data-element="Lightning" onclick="setElementFilter('Lightning', this)">Lightning</button>
+                <button class="filter-btn" data-element="Ice" onclick="setElementFilter('Ice', this)">Ice</button>
+                <button class="filter-btn" data-element="Wind" onclick="setElementFilter('Wind', this)">Wind</button>
+                <button class="filter-btn" data-element="Fire" onclick="setElementFilter('Fire', this)">Fire</button>
+                <button class="filter-btn" data-element="Imaginary" onclick="setElementFilter('Imaginary', this)">Imaginary</button>
+                <button class="filter-btn" data-element="Quantum" onclick="setElementFilter('Quantum', this)">Quantum</button>
+                <button class="filter-btn" data-element="Physical" onclick="setElementFilter('Physical', this)">Physical</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="character-grid" id="characterGrid">
+          <article class="char-card" data-path="Abundance" data-element="Lightning">
+            <a href="./bailu.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Bailu_Splash_Art.webp" alt="Bailu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">BAILU // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Abundance_symbol.webp" alt="Abundance" title="Abundance" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Lightning.webp" alt="Lightning" title="Lightning" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Bailu</h3><p class="char-faction">Xianzhou Alliance • Vidyadhara Healer</p><p class="char-summary">Provides Invigoration healing bounces, Max HP boosts, and an emergency revive once per battle.</p><div class="char-meta"><span>Role: Healer / Revive</span><span>Scaling: Max HP / SPD</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="The Hunt" data-element="Wind">
+            <a href="./feixiao.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Feixiao_Splash_Art.webp" alt="Feixiao" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">FEIXIAO // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/The_Hunt_symbol.webp" alt="The Hunt" title="The Hunt" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Wind.webp" alt="Wind" title="Wind" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Feixiao</h3><p class="char-faction">Xianzhou Yaoqing • Merlin's Claw</p><p class="char-summary">Builds Flying Aureus points from ally attacks to execute rapid follow-up combos and single-target Ultimates.</p><div class="char-meta"><span>Role: Follow-Up DPS</span><span>Scaling: ATK / CRIT</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Preservation" data-element="Quantum">
+            <a href="./fu-xuan.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Fu_Xuan_Splash_Art.webp" alt="Fu Xuan" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">FU XUAN // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Preservation_symbol.webp" alt="Preservation" title="Preservation" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Quantum.webp" alt="Quantum" title="Quantum" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Fu Xuan</h3><p class="char-faction">Xianzhou Alliance • Master Diviner</p><p class="char-summary">Redirects incoming ally damage to herself, grants team CRIT Rate, and restores HP periodically.</p><div class="char-meta"><span>Role: Damage Mitigation</span><span>Scaling: Max HP / SPD</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Nihility" data-element="Fire">
+            <a href="./fugue.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Fugue_Splash_Art.webp" alt="Fugue" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">FUGUE // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Nihility_symbol.webp" alt="Nihility" title="Nihility" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Fire.webp" alt="Fire" title="Fire" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Fugue</h3><p class="char-faction">Xianzhou Alliance • Returned Envoy</p><p class="char-summary">Enables Exo-Toughness bars, boosts ally Break Effect, and provides colorless toughness reduction support.</p><div class="char-meta"><span>Role: Break Support</span><span>Scaling: Break Effect / EHR</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Nihility" data-element="Fire">
+            <a href="./guinaifen.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Guinaifen_Splash_Art.webp" alt="Guinaifen" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">GUINAIFEN // 4★</div><span class="rarity-badge">★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Nihility_symbol.webp" alt="Nihility" title="Nihility" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Fire.webp" alt="Fire" title="Fire" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Guinaifen</h3><p class="char-faction">Xianzhou Alliance • Street Performer</p><p class="char-summary">Applies Burn DoT and Firekiss vulnerability stacks that amplify damage taken by affected targets.</p><div class="char-meta"><span>Role: Burn DoT / Debuffer</span><span>Scaling: ATK / EHR</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Harmony" data-element="Physical">
+            <a href="./hanya.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Hanya_Splash_Art.webp" alt="Hanya" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">HANYA // 4★</div><span class="rarity-badge">★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Harmony_symbol.webp" alt="Harmony" title="Harmony" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Physical.webp" alt="Physical" title="Physical" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Hanya</h3><p class="char-faction">Xianzhou Alliance • Ten-Lords Commission Judge</p><p class="char-summary">Places Burden on enemies to recover Skill Points and grant team SPD and ATK buffs.</p><div class="char-meta"><span>Role: SP &amp; SPD Support</span><span>Scaling: SPD / ATK</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Abundance" data-element="Wind">
+            <a href="./huohuo.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Huohuo_Splash_Art.webp" alt="Huohuo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">HUOHUO // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Abundance_symbol.webp" alt="Abundance" title="Abundance" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Wind.webp" alt="Wind" title="Wind" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Huohuo</h3><p class="char-faction">Xianzhou Alliance • Ten-Lords Judge &amp; Mr. Tail</p><p class="char-summary">Cleanses debuffs, heals allies across turns, and restores team Energy with ATK buffs on Ultimate.</p><div class="char-meta"><span>Role: Cleanse / Energy Healer</span><span>Scaling: Max HP / SPD</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Nihility" data-element="Fire">
+            <a href="./jiaoqiu.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Jiaoqiu_Splash_Art.webp" alt="Jiaoqiu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">JIAOQIU // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Nihility_symbol.webp" alt="Nihility" title="Nihility" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Fire.webp" alt="Fire" title="Fire" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Jiaoqiu</h3><p class="char-faction">Xianzhou Alliance • Yaoqing Healer &amp; Alchemist</p><p class="char-summary">Deploys a field that applies Ashen Roast stacks, increases enemy DMG taken, and deals Burn DoT.</p><div class="char-meta"><span>Role: Vulnerability Debuffer</span><span>Scaling: Effect Hit Rate</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Erudition" data-element="Lightning">
+            <a href="./jing-yuan.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Jing_Yuan_Splash_Art.webp" alt="Jing Yuan" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">JING YUAN // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Erudition_symbol.webp" alt="Erudition" title="Erudition" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Lightning.webp" alt="Lightning" title="Lightning" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Jing Yuan</h3><p class="char-faction">Xianzhou Alliance • Luofu General</p><p class="char-summary">Commands the Lightning-Lord to deliver heavy multi-hit follow-up strikes and AoE Lightning clears.</p><div class="char-meta"><span>Role: AoE Follow-Up DPS</span><span>Scaling: ATK / CRIT</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Destruction" data-element="Ice">
+            <a href="./jingliu.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Jingliu_Splash_Art.webp" alt="Jingliu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">JINGLIU // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Destruction_symbol.webp" alt="Destruction" title="Destruction" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Ice.webp" alt="Ice" title="Ice" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Jingliu</h3><p class="char-faction">Xianzhou Alliance • Former Quintet Swordmaster</p><p class="char-summary">Enters Spectral Transmigration to surge CRIT Rate, drain ally HP, and unleash heavy Ice blast attacks.</p><div class="char-meta"><span>Role: Blast Hypercarry</span><span>Scaling: ATK / CRIT DMG</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Abundance" data-element="Fire">
+            <a href="./lingsha.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Lingsha_Splash_Art.webp" alt="Lingsha" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">LINGSHA // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Abundance_symbol.webp" alt="Abundance" title="Abundance" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Fire.webp" alt="Fire" title="Fire" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Lingsha</h3><p class="char-faction">Xianzhou Alliance • Vidyadhara Cauldron Master</p><p class="char-summary">Summons Fuyuan to cleanse, heal, and deal AoE Fire toughness damage in Break teams.</p><div class="char-meta"><span>Role: Break Healer / Sub-DPS</span><span>Scaling: Break Effect / ATK</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Abundance" data-element="Imaginary">
+            <a href="./luocha.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Luocha_Splash_Art.webp" alt="Luocha" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">LUOCHA // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Abundance_symbol.webp" alt="Abundance" title="Abundance" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Imaginary.webp" alt="Imaginary" title="Imaginary" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Luocha</h3><p class="char-faction">Xianzhou Alliance • Foreign Trader &amp; Healer</p><p class="char-summary">Deploys an Abyss Flower field that heals allies when attacking, triggers emergency auto-heals, and dispels enemy buffs on Ultimate.</p><div class="char-meta"><span>Role: SP-Positive Healer</span><span>Scaling: ATK / SPD / ERR</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="The Hunt" data-element="Lightning">
+            <a href="./moze.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Moze_Splash_Art.webp" alt="Moze" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">MOZE // 4★</div><span class="rarity-badge">★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/The_Hunt_symbol.webp" alt="The Hunt" title="The Hunt" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Lightning.webp" alt="Lightning" title="Lightning" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Moze</h3><p class="char-faction">Xianzhou Alliance • Shadow Guard</p><p class="char-summary">Marks a target as Prey to launch stealthy Lightning follow-up strikes and boost follow-up DMG taken.</p><div class="char-meta"><span>Role: Sub-DPS / Follow-Up</span><span>Scaling: ATK / CRIT</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Erudition" data-element="Quantum">
+            <a href="./qingque.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Qingque_Splash_Art.webp" alt="Qingque" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">QINGQUE // 4★</div><span class="rarity-badge">★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Erudition_symbol.webp" alt="Erudition" title="Erudition" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Quantum.webp" alt="Quantum" title="Quantum" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Qingque</h3><p class="char-faction">Xianzhou Alliance • Divination Commission Clerk</p><p class="char-summary">Draws jade tiles to empower her Basic ATK into a heavy blast attack once she completes a matching set.</p><div class="char-meta"><span>Role: Blast DPS</span><span>Scaling: ATK / CRIT</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="The Hunt" data-element="Physical">
+            <a href="./sushang.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Sushang_Splash_Art.webp" alt="Sushang" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">SUSHANG // 4★</div><span class="rarity-badge">★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/The_Hunt_symbol.webp" alt="The Hunt" title="The Hunt" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Physical.webp" alt="Physical" title="Physical" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Sushang</h3><p class="char-faction">Xianzhou Alliance • Cloud Knight Trainee</p><p class="char-summary">Delivers rapid Physical sword strikes with Sword Stance follow-ups against Weakness Broken enemies.</p><div class="char-meta"><span>Role: Single-Target DPS</span><span>Scaling: ATK / CRIT</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Harmony" data-element="Lightning">
+            <a href="./tingyun.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Tingyun_Splash_Art.webp" alt="Tingyun" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">TINGYUN // 4★</div><span class="rarity-badge">★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Harmony_symbol.webp" alt="Harmony" title="Harmony" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Lightning.webp" alt="Lightning" title="Lightning" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Tingyun</h3><p class="char-faction">Xianzhou Alliance • Amicassador</p><p class="char-summary">Grants Benediction bonus Lightning damage and restores 50 Energy to a chosen ally via Ultimate.</p><div class="char-meta"><span>Role: ATK &amp; Energy Support</span><span>Scaling: ATK / SPD</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Destruction" data-element="Quantum">
+            <a href="./xueyi.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Xueyi_Splash_Art.webp" alt="Xueyi" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">XUEYI // 4★</div><span class="rarity-badge">★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Destruction_symbol.webp" alt="Destruction" title="Destruction" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Quantum.webp" alt="Quantum" title="Quantum" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Xueyi</h3><p class="char-faction">Xianzhou Alliance • Ten-Lords Commission Judge</p><p class="char-summary">Converts Break Effect into DMG% and unleashes a Karma follow-up when toughness is reduced.</p><div class="char-meta"><span>Role: Hybrid Break DPS</span><span>Scaling: Break Effect / ATK</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="The Hunt" data-element="Ice">
+            <a href="./yanqing.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Yanqing_Splash_Art.webp" alt="Yanqing" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">YANQING // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/The_Hunt_symbol.webp" alt="The Hunt" title="The Hunt" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Ice.webp" alt="Ice" title="Ice" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Yanqing</h3><p class="char-faction">Xianzhou Alliance • Luofu Sword Champion</p><p class="char-summary">Single-target Ice duelist who gains high CRIT Rate and CRIT DMG while maintaining Soulsteel Sync.</p><div class="char-meta"><span>Role: Single-Target DPS</span><span>Scaling: ATK / CRIT DMG</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Elation" data-element="Physical">
+            <a href="./yaoguang.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Yao_Guang_Splash_Art.webp" alt="Yaoguang" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">YAOGUANG // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Elation_symbol.webp" alt="Elation" title="Elation" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Physical.webp" alt="Physical" title="Physical" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Yaoguang</h3><p class="char-faction">Xianzhou Alliance • Seer &amp; Strategist</p><p class="char-summary">Blends Xianzhou foresight with high-tempo Elation stack bursts, Punchline generation, and Physical strikes.</p><div class="char-meta"><span>Role: Elation Support</span><span>Scaling: SPD / Elation</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Harmony" data-element="Imaginary">
+            <a href="./yukong.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Yukong_Splash_Art.webp" alt="Yukong" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">YUKONG // 4★</div><span class="rarity-badge">★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Harmony_symbol.webp" alt="Harmony" title="Harmony" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Imaginary.webp" alt="Imaginary" title="Imaginary" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Yukong</h3><p class="char-faction">Xianzhou Alliance • Sky-Faring Commission Helm</p><p class="char-summary">Grants large ATK, CRIT Rate, and CRIT DMG buffs during Roaring Bowstrings windows.</p><div class="char-meta"><span>Role: Burst CRIT Buffer</span><span>Scaling: ATK / CRIT</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Destruction" data-element="Physical">
+            <a href="./yunli.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Yunli_Splash_Art.webp" alt="Yunli" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">YUNLI // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Destruction_symbol.webp" alt="Destruction" title="Destruction" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Physical.webp" alt="Physical" title="Physical" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Yunli</h3><p class="char-faction">Xianzhou Alliance • Zhuming Greatsword Prodigy</p><p class="char-summary">Draws enemy aggro and counters incoming attacks with heavy Physical slashes and CRIT DMG bursts.</p><div class="char-meta"><span>Role: Counter DPS</span><span>Scaling: ATK / CRIT DMG</span></div>
+              </div>
+            </a>
+          </article>
+        </div>
+        <p class="archive-note" id="archiveStatus">Showing 21 Xianzhou Alliance playable character(s).</p>
+      </section>
+    </main>
+
+    <aside class="audio-dock" aria-label="Background Music Volume">
+      <audio id="bgMusic" autoplay loop preload="auto"><source src="./background_music.mp3" type="audio/mpeg" /></audio>
+      <span class="audio-label">♪ BGM</span>
+      <label class="volume-wrap"><span class="sr-only">Music Volume</span><input type="range" id="musicVolume" min="0" max="1" step="0.05" value="0.45" oninput="setMusicVolume(this.value)" /></label>
+    </aside>
+
+    <footer class="site-footer">
+      <p><strong>Astral Express Data Bank</strong> — Xianzhou Alliance Directory (Version 4.7)</p>
+    </footer>
+
+    <script>
+      let activePath = 'all', activeElement = 'all';
+      function setTheme(t) { t === 'dark' ? document.documentElement.removeAttribute('data-theme') : document.documentElement.setAttribute('data-theme', t); localStorage.setItem('hsr-wiki-theme', t); }
+      (function () { const s = localStorage.getItem('hsr-wiki-theme') || 'dark'; document.getElementById('themeSelect').value = s; setTheme(s); })();
+      function toggleFactionsMenu(e) { e.stopPropagation(); const m = document.getElementById('factionsMenu'), b = document.getElementById('factionsBtn'); b.setAttribute('aria-expanded', String(m.classList.toggle('open'))); }
+      document.addEventListener('click', (e) => { if (!document.querySelector('.nav-dropdown')?.contains(e.target)) { document.getElementById('factionsMenu')?.classList.remove('open'); document.getElementById('factionsBtn')?.setAttribute('aria-expanded', 'false'); } });
+      function setPathFilter(p, btn) { activePath = p; document.querySelectorAll('[data-path]').forEach(b => b.classList.remove('active')); btn.classList.add('active'); applyFilters(); }
+      function setElementFilter(el, btn) { activeElement = el; document.querySelectorAll('[data-element]').forEach(b => b.classList.remove('active')); btn.classList.add('active'); applyFilters(); }
+      function applyFilters() {
+        let count = 0;
+        document.querySelectorAll('.char-card').forEach(c => {
+          const show = (activePath === 'all' || c.dataset.path === activePath) && (activeElement === 'all' || c.dataset.element === activeElement);
+          c.style.display = show ? 'flex' : 'none';
+          if (show) count++;
+        });
+        document.getElementById('archiveStatus').textContent = `Showing ${count} Xianzhou Alliance playable character(s).`;
+      }
+      const audioEl = document.getElementById('bgMusic'), volumeSlider = document.getElementById('musicVolume');
+      if (audioEl && volumeSlider) {
+        const v = localStorage.getItem('hsr-music-volume') ?? '0.45'; volumeSlider.value = v; audioEl.volume = Number(v);
+        const t = sessionStorage.getItem('hsr-music-time'); if (t) audioEl.addEventListener('loadedmetadata', () => { audioEl.currentTime = Number(t); }, { once: true });
+        const play = () => audioEl.play().catch(() => {}); play();
+        document.addEventListener('pointerdown', play, { once: true }); document.addEventListener('keydown', play, { once: true });
+        window.addEventListener('beforeunload', () => sessionStorage.setItem('hsr-music-time', String(audioEl.currentTime || 0)));
+      }
+      function setMusicVolume(v) { if (audioEl) { audioEl.volume = Number(v); localStorage.setItem('hsr-music-volume', String(v)); } }
+    </script>
+  </body>
+</html>

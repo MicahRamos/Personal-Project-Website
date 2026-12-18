@@ -1,0 +1,214 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fire Element — Astral Express Data Bank (v4.7)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="bg-gif-layer" aria-hidden="true">
+      <img src="./background.gif" alt="" loading="eager" decoding="async" />
+      <div class="bg-gif-scrim"></div>
+    </div>
+
+    <header class="site-header">
+      <a href="./index.html" class="brand-logo">
+        <span class="star-emblem" aria-hidden="true">✦</span>
+        <span>ASTRAL <strong class="accent">DATA BANK</strong></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html#paths" class="nav-link">Character Archive</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="factionsBtn" aria-expanded="false" aria-controls="factionsMenu" onclick="toggleFactionsMenu(event)">
+            Factions ▾
+          </button>
+          <ul class="dropdown-menu" id="factionsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./astral-express.html">Astral Express</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./herta-space-station.html">Herta Space Station</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./genius-society.html">Genius Society</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./belobog.html">Belobog</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./xianzhou-alliance.html">Xianzhou Alliance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./stellaron-hunters.html">Stellaron Hunters</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./penacony.html">Penacony</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./amphoreus.html">Amphoreus</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./planarcadia.html">Planarcadia</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./ipc.html">Interastral Peace Corporation (IPC)</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./galaxy-rangers.html">Galaxy Rangers</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./others.html">Others</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="pathsBtn" aria-expanded="false" aria-controls="pathsMenu" onclick="togglePathsMenu(event)">
+            Paths ▾
+          </button>
+          <ul class="dropdown-menu" id="pathsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-destruction.html">Destruction</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-the-hunt.html">The Hunt</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-erudition.html">Erudition</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-harmony.html">Harmony</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-nihility.html">Nihility</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-preservation.html">Preservation</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-abundance.html">Abundance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-remembrance.html">Remembrance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-elation.html">Elation</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="elementsBtn" aria-expanded="false" aria-controls="elementsMenu" onclick="toggleElementsMenu(event)">
+            Fire ▾
+          </button>
+          <ul class="dropdown-menu" id="elementsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-physical.html">Physical</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-fire.html">Fire</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-ice.html">Ice</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-lightning.html">Lightning</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-wind.html">Wind</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-quantum.html">Quantum</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./element-imaginary.html">Imaginary</a></li>
+          </ul>
+        </div>
+
+        <select id="themeSelect" onchange="setTheme(this.value)" class="theme-select" aria-label="Color Theme">
+          <option value="dark">Astral Night</option>
+          <option value="light">Herta Station</option>
+        </select>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-terminal">
+        <div class="hero-content">
+          <div class="telemetry-pill">
+            <span class="pulse-dot"></span>
+            ELEMENT CODEX // v4.7
+          </div>
+          <div class="hero-title-with-symbol">
+            <img src="assets/images/Type_Fire.webp" alt="Fire Element Symbol" class="path-symbol-hero" onerror="this.style.display='none';" />
+            <h1>Fire</h1>
+          </div>
+          <p class="hero-lead">
+            Scorching flames, combustion, and incandescent energy. Inflicting a Fire Weakness Break triggers <strong>Burn</strong>, dealing Fire Damage over Time at the start of each affected enemy's turn.
+          </p>
+          <div class="hero-actions">
+            <a href="#break" class="btn btn-primary">Weakness Break &amp; Burn</a>
+            <a href="#roster" class="btn btn-ghost">Fire Characters</a>
+          </div>
+        </div>
+
+        <aside class="telemetry-card" aria-label="Fire Element Summary">
+          <div class="card-kicker">ELEMENT TELEMETRY</div>
+          <h2>Fire</h2>
+          <ul class="telemetry-list">
+            <li><span>Break Effect</span><strong>Burn (Fire DoT)</strong></li>
+            <li><span>DoT Scaling</span><strong>Break Effect &amp; Character Level</strong></li>
+            <li><span>Strength</span><strong>Consistent DoT &amp; AoE/Follow-Up pressure</strong></li>
+            <li><span>Synergies</span><strong>DoT, Break, Follow-Up &amp; Elation</strong></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="wiki-section" id="break">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">COMBAT MECHANICS</span>
+            <h2>Weakness Break &amp; Burn</h2>
+          </div>
+        </div>
+
+        <div class="bento-paths">
+          <div class="path-box">
+            <h3>Burn Application</h3>
+            <p>
+              Breaking an enemy's Toughness with a Fire attack inflicts <strong>Burn</strong> alongside immediate Fire Break DMG, ticking Fire DoT at the start of the target's turn.
+            </p>
+          </div>
+          <div class="path-box">
+            <h3>Tactical Utility</h3>
+            <p>
+              Fire combines steady DoT ticks with aggressive offense across Destruction, The Hunt, Erudition, Preservation, Abundance, and Elation kits.
+            </p>
+          </div>
+          <div class="path-box">
+            <h3>Path Crossover</h3>
+            <p>
+              Whether igniting waves with AoE bursts or applying heat through follow-ups and Elation antics, Fire keeps steady pressure on enemies.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wiki-section" id="roster">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">ARCHIVED UNIT DIRECTORY</span>
+            <h2>Playable Fire Characters</h2>
+          </div>
+        </div>
+
+        <div class="path-box">
+          <p class="roster-intro">
+            Playable characters aligned with Fire (sorted alphabetically):
+          </p>
+          <div class="filter-bar roster-chip-list">
+            <span class="filter-btn roster-chip"><span>Asta</span><span class="roster-chip-meta">(Harmony • 4★)</span></span>
+            <span class="filter-btn roster-chip"><span>Firefly</span><span class="roster-chip-meta">(Destruction • 5★)</span></span>
+            <span class="filter-btn roster-chip"><span>Fugue</span><span class="roster-chip-meta">(Nihility • 5★)</span></span>
+            <span class="filter-btn roster-chip"><span>Gallagher</span><span class="roster-chip-meta">(Abundance • 4★)</span></span>
+            <span class="filter-btn roster-chip"><span>Guinaifen</span><span class="roster-chip-meta">(Nihility • 4★)</span></span>
+            <span class="filter-btn roster-chip"><span>Himeko</span><span class="roster-chip-meta">(Erudition • 5★)</span></span>
+            <span class="filter-btn roster-chip"><span>Himeko • Nova</span><span class="roster-chip-meta">(Erudition • 5★)</span></span>
+            <span class="filter-btn roster-chip"><span>Hook</span><span class="roster-chip-meta">(Destruction • 4★)</span></span>
+            <span class="filter-btn roster-chip"><span>Jiaoqiu</span><span class="roster-chip-meta">(Nihility • 5★)</span></span>
+            <span class="filter-btn roster-chip"><span>Lingsha</span><span class="roster-chip-meta">(Abundance • 5★)</span></span>
+            <span class="filter-btn roster-chip"><span>Mortenax Blade</span><span class="roster-chip-meta">(Nihility • 5★)</span></span>
+            <span class="filter-btn roster-chip"><span>Sparxie</span><span class="roster-chip-meta">(Elation • 5★)</span></span>
+            <span class="filter-btn roster-chip"><span>The Dahlia</span><span class="roster-chip-meta">(Nihility • 5★)</span></span>
+            <span class="filter-btn roster-chip"><span>Topaz &amp; Numby</span><span class="roster-chip-meta">(The Hunt • 5★)</span></span>
+            <span class="filter-btn roster-chip"><span>Trailblazer (Preservation)</span><span class="roster-chip-meta">(Preservation • 5★)</span></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="audio-dock" aria-label="Background Music Volume">
+      <audio id="bgMusic" autoplay loop preload="auto"><source src="./background_music.mp3" type="audio/mpeg" /></audio>
+      <span class="audio-label">♪ BGM</span>
+      <label class="volume-wrap"><span class="sr-only">Music Volume</span><input type="range" id="musicVolume" min="0" max="1" step="0.05" value="0.45" oninput="setMusicVolume(this.value)" /></label>
+    </aside>
+
+    <footer class="site-footer">
+      <p><strong>Astral Express Data Bank</strong> — Fire Element Codex (Version 4.7)</p>
+    </footer>
+
+    <script>
+      function setTheme(t) { t === 'dark' ? document.documentElement.removeAttribute('data-theme') : document.documentElement.setAttribute('data-theme', t); localStorage.setItem('hsr-wiki-theme', t); }
+      (function () { const s = localStorage.getItem('hsr-wiki-theme') || 'dark'; document.getElementById('themeSelect').value = s; setTheme(s); })();
+      function closeAllMenusExcept(keepId) { [{ menuId: 'factionsMenu', btnId: 'factionsBtn' }, { menuId: 'pathsMenu', btnId: 'pathsBtn' }, { menuId: 'elementsMenu', btnId: 'elementsBtn' }].forEach(({ menuId, btnId }) => { if (menuId !== keepId) { document.getElementById(menuId)?.classList.remove('open'); document.getElementById(btnId)?.setAttribute('aria-expanded', 'false'); } }); }
+      function toggleFactionsMenu(e) { e.stopPropagation(); closeAllMenusExcept('factionsMenu'); const m = document.getElementById('factionsMenu'), b = document.getElementById('factionsBtn'); b.setAttribute('aria-expanded', String(m.classList.toggle('open'))); }
+      function togglePathsMenu(e) { e.stopPropagation(); closeAllMenusExcept('pathsMenu'); const m = document.getElementById('pathsMenu'), b = document.getElementById('pathsBtn'); b.setAttribute('aria-expanded', String(m.classList.toggle('open'))); }
+      function toggleElementsMenu(e) { e.stopPropagation(); closeAllMenusExcept('elementsMenu'); const m = document.getElementById('elementsMenu'), b = document.getElementById('elementsBtn'); b.setAttribute('aria-expanded', String(m.classList.toggle('open'))); }
+      document.addEventListener('click', (e) => { if (!e.target.closest('.nav-dropdown')) closeAllMenusExcept(null); });
+      const audioEl = document.getElementById('bgMusic'), volumeSlider = document.getElementById('musicVolume');
+      if (audioEl && volumeSlider) {
+        const v = localStorage.getItem('hsr-music-volume') ?? '0.45'; volumeSlider.value = v; audioEl.volume = Number(v);
+        const t = sessionStorage.getItem('hsr-music-time'); if (t) audioEl.addEventListener('loadedmetadata', () => { audioEl.currentTime = Number(t); }, { once: true });
+        const play = () => audioEl.play().catch(() => {}); play();
+        document.addEventListener('pointerdown', play, { once: true }); document.addEventListener('keydown', play, { once: true });
+        window.addEventListener('beforeunload', () => sessionStorage.setItem('hsr-music-time', String(audioEl.currentTime || 0)));
+      }
+      function setMusicVolume(v) { if (audioEl) { audioEl.volume = Number(v); localStorage.setItem('hsr-music-volume', String(v)); } }
+    </script>
+  </body>
+</html>

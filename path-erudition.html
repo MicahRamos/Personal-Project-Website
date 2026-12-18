@@ -1,0 +1,305 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Path of Erudition — Astral Express Data Bank (v4.7)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="bg-gif-layer" aria-hidden="true">
+      <img src="./background.gif" alt="" loading="eager" decoding="async" />
+      <div class="bg-gif-scrim"></div>
+    </div>
+
+    <header class="site-header">
+      <a href="./index.html" class="brand-logo">
+        <span class="star-emblem" aria-hidden="true">✦</span>
+        <span>ASTRAL <strong class="accent">DATA BANK</strong></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html#paths" class="nav-link">Character Archive</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="factionsBtn" aria-expanded="false" aria-controls="factionsMenu" onclick="toggleFactionsMenu(event)">
+            Factions ▾
+          </button>
+          <ul class="dropdown-menu" id="factionsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./astral-express.html">Astral Express</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./herta-space-station.html">Herta Space Station</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./genius-society.html">Genius Society</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./belobog.html">Belobog</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./xianzhou-alliance.html">Xianzhou Alliance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./stellaron-hunters.html">Stellaron Hunters</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./penacony.html">Penacony</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./amphoreus.html">Amphoreus</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./planarcadia.html">Planarcadia</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./ipc.html">Interastral Peace Corporation (IPC)</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./galaxy-rangers.html">Galaxy Rangers</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./others.html">Others</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="pathsBtn" aria-expanded="false" aria-controls="pathsMenu" onclick="togglePathsMenu(event)">
+            Erudition ▾
+          </button>
+          <ul class="dropdown-menu" id="pathsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-destruction.html">Destruction</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-the-hunt.html">The Hunt</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-erudition.html">Erudition</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-harmony.html">Harmony</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-nihility.html">Nihility</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-preservation.html">Preservation</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-abundance.html">Abundance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-remembrance.html">Remembrance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./path-elation.html">Elation</a></li>
+          </ul>
+        </div>
+
+        <a href="./index.html#elements" class="nav-link">Elements</a>
+
+        <select id="themeSelect" onchange="setTheme(this.value)" class="theme-select" aria-label="Color Theme">
+          <option value="dark">Astral Night</option>
+          <option value="light">Herta Station</option>
+        </select>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-terminal">
+        <div class="hero-content">
+          <div class="telemetry-pill">
+            <span class="pulse-dot"></span>
+            AEON PATH CODEX // v4.7
+          </div>
+          <div class="hero-title-with-symbol">
+            <img src="assets/images/Erudition_symbol.webp" alt="Path of Erudition Symbol" class="path-symbol-hero" onerror="this.style.display='none';" />
+            <h1>Path of Erudition</h1>
+          </div>
+          <p class="hero-lead">
+            Inquisitive, calculating, and boundless—the Path of Erudition seeks to decode every variable of the cosmos and resolve the universe's ultimate questions. Across battlefield telemetry, Erudition units dominate multi-target engagements through sweeping AoE attacks, Ultimate cycling, and reactive follow-ups.
+          </p>
+          <div class="hero-actions">
+            <a href="#codex" class="btn btn-primary">Path &amp; Aeon Lore</a>
+            <a href="#combat" class="btn btn-ghost">Combat Mechanics</a>
+          </div>
+        </div>
+
+        <aside class="telemetry-card" aria-label="Presiding Aeon Summary">
+          <div class="card-kicker">PRESIDING AEON</div>
+          <div class="aeon-artwork-frame">
+            <img src="assets/images/Aeon_Nous.webp" alt="Nous, Aeon of Erudition" onerror="this.parentElement.style.display='none';" />
+          </div>
+          <h2>Nous</h2>
+          <ul class="telemetry-list">
+            <li><span>Title</span><strong>The Droidhead</strong></li>
+            <li><span>Creator</span><strong>Zandar One Kuwabara</strong></li>
+            <li><span>Emanators</span><strong>Genius Society Select</strong></li>
+            <li><span>Combat Role</span><strong>AoE Wave Clear / Ultimate DPS</strong></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="wiki-section" id="codex">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">COSMIC PHILOSOPHY &amp; LORE</span>
+            <h2>The Pursuit of Ultimate Truth</h2>
+          </div>
+        </div>
+
+        <div class="bento-paths">
+          <div class="path-box">
+            <h3>Ascension of Nous</h3>
+            <p>
+              Originally constructed as an astral supercomputer by Zandar One Kuwabara—the very first member of the Genius Society—Nous calculated reality to such an unfathomable depth that the machine ascended into an Aeon.
+            </p>
+            <p>
+              Rather than handing out answers to mortals, Nous poses cosmic questions and observes how exceptional minds attempt to solve them.
+            </p>
+          </div>
+
+          <div class="path-box">
+            <h3>Core Philosophy &amp; Drive</h3>
+            <p>
+              Erudition values logic, curiosity, experimentation, and intellectual breakthroughs above sentiment or convention. Pathstriders of Erudition view every obstacle as an equation waiting to be solved—even if the experiment carries catastrophic risk.
+            </p>
+            <p>
+              This comprehensive worldview translates mechanically into covering the entire battlefield at once rather than tunneling on a single variable.
+            </p>
+          </div>
+
+          <div class="path-box">
+            <h3>Factions &amp; Emanators</h3>
+            <p>
+              The <strong>Genius Society</strong> (including Herta, Ruan Mei, Screwllum, and Dr. Primitive) represents Nous's personally selected thinkers, while the <strong>Intelligentsia Guild</strong> disseminates academic scholarship across the IPC's sphere.
+            </p>
+            <p>
+              Emanators of Erudition, such as Madam Herta, command reality-warping intellects capable of simulating entire universes inside pocket spaces.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wiki-section" id="combat">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SYSTEM ARCHITECTURE</span>
+            <h2>Combat &amp; Universe Mechanics</h2>
+          </div>
+        </div>
+
+        <div class="bento-paths">
+          <div class="path-box">
+            <h3>Battlefield Role &amp; Aggro</h3>
+            <p>
+              Erudition units specialize in full-field AoE pressure and rapid wave clear. They carry a base aggro/Taunt weight of <strong>100</strong>, relying on team sustains while they scale damage across 3 to 5 targets simultaneously.
+            </p>
+            <p>
+              Because hitting multiple enemies generates extra Energy per target struck, Erudition carries thrive in multi-target encounters and Pure Fiction-style waves.
+            </p>
+          </div>
+
+          <div class="path-box">
+            <h3>Signature Kit Archetypes</h3>
+            <p>
+              Signature Erudition patterns include <strong>5-target AoE Ultimates</strong>, conditional <strong>Follow-Up Attacks</strong> triggered by Weakness Breaks or ally actions, stack-building enhanced Skills, and multi-tier Energy thresholds.
+            </p>
+            <p>
+              Many Erudition sub-DPS units also convert frequent AoE hits into team-wide Energy or DMG amplification for a paired carry.
+            </p>
+          </div>
+
+          <div class="path-box">
+            <h3>Simulated &amp; Divergent Universe</h3>
+            <p>
+              In Simulated and Divergent Universe modes, Erudition revolves around <strong>Brain in a Vat</strong>—an auxiliary Energy reservoir that charges when enemies are defeated or Ultimates are cast, enabling back-to-back Ultimate activations.
+            </p>
+            <p>
+              Blessings heavily amplify Ultimate DMG, multi-target scaling, and immediate Ultimate refunds upon breaking or clearing waves.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wiki-section" id="roster">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">ARCHIVED PATHSTRIDERS</span>
+            <h2>Playable Erudition Characters</h2>
+          </div>
+        </div>
+
+        <div class="path-box">
+          <p class="roster-intro">
+            Playable units aligned with the Path of Erudition across your faction directories (sorted alphabetically):
+          </p>
+          <div class="filter-bar roster-chip-list">
+            <a href="./amphoreus.html" class="filter-btn roster-chip" aria-label="Anaxa — Erudition, Wind, 5-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Anaxa</span>
+              <span class="roster-chip-meta">(Wind • 5★)</span>
+            </a>
+
+            <a href="./others.html" class="filter-btn roster-chip" aria-label="Argenti — Erudition, Physical, 5-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Argenti</span>
+              <span class="roster-chip-meta">(Physical • 5★)</span>
+            </a>
+
+            <a href="./herta-space-station.html" class="filter-btn roster-chip" aria-label="Herta — Erudition, Ice, 4-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Herta</span>
+              <span class="roster-chip-meta">(Ice • 4★)</span>
+            </a>
+
+            <a href="./astral-express.html" class="filter-btn roster-chip" aria-label="Himeko — Erudition, Fire, 5-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Himeko</span>
+              <span class="roster-chip-meta">(Fire • 5★)</span>
+            </a>
+
+            <a href="./ipc.html" class="filter-btn roster-chip" aria-label="Jade — Erudition, Quantum, 5-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Jade</span>
+              <span class="roster-chip-meta">(Quantum • 5★)</span>
+            </a>
+
+            <a href="./xianzhou-alliance.html" class="filter-btn roster-chip" aria-label="Jing Yuan — Erudition, Lightning, 5-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Jing Yuan</span>
+              <span class="roster-chip-meta">(Lightning • 5★)</span>
+            </a>
+
+            <a href="./xianzhou-alliance.html" class="filter-btn roster-chip" aria-label="Qingque — Erudition, Quantum, 4-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Qingque</span>
+              <span class="roster-chip-meta">(Quantum • 4★)</span>
+            </a>
+
+            <a href="./galaxy-rangers.html" class="filter-btn roster-chip" aria-label="Rappa — Erudition, Imaginary, 5-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Rappa</span>
+              <span class="roster-chip-meta">(Imaginary • 5★)</span>
+            </a>
+
+            <a href="./others.html" class="filter-btn roster-chip" aria-label="Rin Tohsaka — Erudition, Quantum, 5-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Rin Tohsaka</span>
+              <span class="roster-chip-meta">(Quantum • 5★)</span>
+            </a>
+
+            <a href="./belobog.html" class="filter-btn roster-chip" aria-label="Serval — Erudition, Lightning, 4-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>Serval</span>
+              <span class="roster-chip-meta">(Lightning • 4★)</span>
+            </a>
+
+            <a href="./genius-society.html" class="filter-btn roster-chip" aria-label="The Herta — Erudition, Ice, 5-star">
+              <img src="assets/images/Erudition_symbol.webp" alt="Erudition" class="path-symbol-sm" onerror="this.style.display='none';" />
+              <span>The Herta</span>
+              <span class="roster-chip-meta">(Ice • 5★)</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="audio-dock" aria-label="Background Music Volume">
+      <audio id="bgMusic" autoplay loop preload="auto"><source src="./background_music.mp3" type="audio/mpeg" /></audio>
+      <span class="audio-label">♪ BGM</span>
+      <label class="volume-wrap"><span class="sr-only">Music Volume</span><input type="range" id="musicVolume" min="0" max="1" step="0.05" value="0.45" oninput="setMusicVolume(this.value)" /></label>
+    </aside>
+
+    <footer class="site-footer">
+      <p><strong>Astral Express Data Bank</strong> — Path of Erudition Codex (Version 4.7)</p>
+    </footer>
+
+    <script>
+      function setTheme(t) { t === 'dark' ? document.documentElement.removeAttribute('data-theme') : document.documentElement.setAttribute('data-theme', t); localStorage.setItem('hsr-wiki-theme', t); }
+      (function () { const s = localStorage.getItem('hsr-wiki-theme') || 'dark'; document.getElementById('themeSelect').value = s; setTheme(s); })();
+      function closeAllMenusExcept(keepId) { [{ menuId: 'factionsMenu', btnId: 'factionsBtn' }, { menuId: 'pathsMenu', btnId: 'pathsBtn' }].forEach(({ menuId, btnId }) => { if (menuId !== keepId) { document.getElementById(menuId)?.classList.remove('open'); document.getElementById(btnId)?.setAttribute('aria-expanded', 'false'); } }); }
+      function toggleFactionsMenu(e) { e.stopPropagation(); closeAllMenusExcept('factionsMenu'); const m = document.getElementById('factionsMenu'), b = document.getElementById('factionsBtn'); b.setAttribute('aria-expanded', String(m.classList.toggle('open'))); }
+      function togglePathsMenu(e) { e.stopPropagation(); closeAllMenusExcept('pathsMenu'); const m = document.getElementById('pathsMenu'), b = document.getElementById('pathsBtn'); b.setAttribute('aria-expanded', String(m.classList.toggle('open'))); }
+      document.addEventListener('click', (e) => { if (!e.target.closest('.nav-dropdown')) closeAllMenusExcept(null); });
+      const audioEl = document.getElementById('bgMusic'), volumeSlider = document.getElementById('musicVolume');
+      if (audioEl && volumeSlider) {
+        const v = localStorage.getItem('hsr-music-volume') ?? '0.45'; volumeSlider.value = v; audioEl.volume = Number(v);
+        const t = sessionStorage.getItem('hsr-music-time'); if (t) audioEl.addEventListener('loadedmetadata', () => { audioEl.currentTime = Number(t); }, { once: true });
+        const play = () => audioEl.play().catch(() => {}); play();
+        document.addEventListener('pointerdown', play, { once: true }); document.addEventListener('keydown', play, { once: true });
+        window.addEventListener('beforeunload', () => sessionStorage.setItem('hsr-music-time', String(audioEl.currentTime || 0)));
+      }
+      function setMusicVolume(v) { if (audioEl) { audioEl.volume = Number(v); localStorage.setItem('hsr-music-volume', String(v)); } }
+    </script>
+  </body>
+</html>

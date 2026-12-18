@@ -1,0 +1,218 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stellaron Hunters — Astral Express Data Bank (v4.7)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      .char-card-link {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .char-card-link:focus-visible {
+        outline: 2px solid var(--accent, #f2b84b);
+        outline-offset: 2px;
+        border-radius: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg-gif-layer" aria-hidden="true">
+      <img src="./background.gif" alt="" loading="eager" decoding="async" />
+      <div class="bg-gif-scrim"></div>
+    </div>
+
+    <header class="site-header">
+      <a href="./index.html" class="brand-logo"><span class="star-emblem" aria-hidden="true">✦</span><span>ASTRAL <strong class="accent">DATA BANK</strong></span></a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html#archive" class="nav-link">Character Archive</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="factionsBtn" aria-expanded="false" aria-controls="factionsMenu" onclick="toggleFactionsMenu(event)">
+            Stellaron Hunters ▾
+          </button>
+          <ul class="dropdown-menu" id="factionsMenu" role="menu">
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./astral-express.html">Astral Express</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./herta-space-station.html">Herta Space Station</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./genius-society.html">Genius Society</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./belobog.html">Belobog</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./xianzhou-alliance.html">Xianzhou Alliance</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./stellaron-hunters.html">Stellaron Hunters</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./penacony.html">Penacony</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./amphoreus.html">Amphoreus</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./planarcadia.html">Planarcadia</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./ipc.html">Interastral Peace Corporation (IPC)</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./galaxy-rangers.html">Galaxy Rangers</a></li>
+            <li><a class="dropdown-item" style="display:block;text-decoration:none;" href="./others.html">Others</a></li>
+          </ul>
+        </div>
+        <a href="./index.html#paths" class="nav-link">Paths</a>
+        <a href="./index.html#elements" class="nav-link">Elements</a>
+        <select id="themeSelect" onchange="setTheme(this.value)" class="theme-select" aria-label="Color Theme">
+          <option value="dark">Astral Night</option>
+          <option value="light">Herta Station</option>
+        </select>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="wiki-section" style="padding-top:3rem;">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">FACTION DIRECTORY // v4.7</span>
+            <h2>Stellaron Hunters Playable Characters</h2>
+          </div>
+
+          <div class="filters-stack">
+            <div class="filter-row">
+              <span class="filter-label">Paths:</span>
+              <div class="filter-bar">
+                <button class="filter-btn active" data-path="all" onclick="setPathFilter('all', this)">All Paths</button>
+                <button class="filter-btn" data-path="Nihility" onclick="setPathFilter('Nihility', this)">Nihility</button>
+                <button class="filter-btn" data-path="Destruction" onclick="setPathFilter('Destruction', this)">Destruction</button>
+                <button class="filter-btn" data-path="Elation" onclick="setPathFilter('Elation', this)">Elation</button>
+              </div>
+            </div>
+            <div class="filter-row">
+              <span class="filter-label">Elements:</span>
+              <div class="filter-bar">
+                <button class="filter-btn active" data-element="all" onclick="setElementFilter('all', this)">All Elements</button>
+                <button class="filter-btn" data-element="Fire" onclick="setElementFilter('Fire', this)">Fire</button>
+                <button class="filter-btn" data-element="Lightning" onclick="setElementFilter('Lightning', this)">Lightning</button>
+                <button class="filter-btn" data-element="Wind" onclick="setElementFilter('Wind', this)">Wind</button>
+                <button class="filter-btn" data-element="Quantum" onclick="setElementFilter('Quantum', this)">Quantum</button>
+                <button class="filter-btn" data-element="Imaginary" onclick="setElementFilter('Imaginary', this)">Imaginary</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="character-grid" id="characterGrid">
+          <article class="char-card" data-path="Destruction" data-element="Wind">
+            <a href="./blade.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Blade_Splash_Art.webp" alt="Blade" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">BLADE // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Destruction_symbol.webp" alt="Destruction" title="Destruction" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Wind.webp" alt="Wind" title="Wind" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Blade</h3><p class="char-faction">Stellaron Hunters • Immortal Swordsman</p><p class="char-summary">Scales Wind damage off Max HP and triggers a multi-hit follow-up after taking five HP loss charges.</p><div class="char-meta"><span>Role: HP-Scaling DPS</span><span>Scaling: Max HP / CRIT</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Destruction" data-element="Fire">
+            <a href="./firefly.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Firefly_Splash_Art.webp" alt="Firefly" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">FIREFLY // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Destruction_symbol.webp" alt="Destruction" title="Destruction" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Fire.webp" alt="Fire" title="Fire" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Firefly</h3><p class="char-faction">Stellaron Hunters • Glamoth Iron Cavalry</p><p class="char-summary">Pilots the Strategic Assault Mech SAM to implant Fire Weakness and unleash high-velocity Super Break damage.</p><div class="char-meta"><span>Role: Super Break DPS</span><span>Scaling: Break Effect</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Nihility" data-element="Lightning">
+            <a href="./kafka.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Kafka_Splash_Art.webp" alt="Kafka" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">KAFKA // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Nihility_symbol.webp" alt="Nihility" title="Nihility" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Lightning.webp" alt="Lightning" title="Lightning" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Kafka</h3><p class="char-faction">Stellaron Hunters • DoT Catalyst</p><p class="char-summary">Detonates existing Damage-over-Time effects on enemies using her Skill and Ultimate.</p><div class="char-meta"><span>Role: DoT Enabler</span><span>Scaling: ATK / SPD</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Nihility" data-element="Fire">
+            <a href="./mortenex-blade.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Mortenax_Blade_Splash_Art.webp" alt="Mortenex Blade" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">MORTENEX BLADE // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Nihility_symbol.webp" alt="Nihility" title="Nihility" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Fire.webp" alt="Fire" title="Fire" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Mortenex Blade</h3><p class="char-faction">Stellaron Hunters • Unbound Variant</p><p class="char-summary">Channels fiery pressure, taunt utility, and debuff synergy across multi-role team comps.</p><div class="char-meta"><span>Role: Debuff / Fire Sub-DPS</span><span>Scaling: HP / Debuffs</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Nihility" data-element="Quantum">
+            <a href="./silver-wolf.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Silver_Wolf_Splash_Art.webp" alt="Silver Wolf" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">SILVER WOLF // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Nihility_symbol.webp" alt="Nihility" title="Nihility" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Quantum.webp" alt="Quantum" title="Quantum" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Silver Wolf</h3><p class="char-faction">Stellaron Hunters • Aether Hacker</p><p class="char-summary">Implants matching Elemental Weaknesses and shreds enemy DEF with stacked Quantum bugs.</p><div class="char-meta"><span>Role: Weakness Implant</span><span>Scaling: EHR / Break</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="char-card" data-path="Elation" data-element="Imaginary">
+            <a href="./silver-wolf-lv999.html" class="char-card-link">
+              <div class="char-portrait"><img src="assets/images/Character_Silver_Wolf_LV.999_Splash_Art.webp" alt="Silver Wolf LV.999" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><div class="portrait-fallback" style="display:none;">SILVER WOLF LV.999 // 5★</div><span class="rarity-badge">★★★★★</span></div>
+              <div class="char-body">
+                <div class="char-tags" aria-label="Path and Element">
+                  <img src="assets/images/Elation_symbol.webp" alt="Elation" title="Elation" class="card-symbol" onerror="this.style.display='none';" />
+                  <img src="assets/images/Type_Imaginary.webp" alt="Imaginary" title="Imaginary" class="card-symbol" onerror="this.style.display='none';" />
+                </div>
+                <h3>Silver Wolf LV.999</h3><p class="char-faction">Stellaron Hunters • Overclocked Profile</p><p class="char-summary">Enters Godmode Player to convert Hidden MMR and SPD into massive Imaginary Elation bursts.</p><div class="char-meta"><span>Role: Elation Main DPS</span><span>Scaling: SPD / CRIT / Elation</span></div>
+              </div>
+            </a>
+          </article>
+        </div>
+        <p class="archive-note" id="archiveStatus">Showing 6 Stellaron Hunters playable character(s).</p>
+      </section>
+    </main>
+
+    <aside class="audio-dock" aria-label="Background Music Volume">
+      <audio id="bgMusic" autoplay loop preload="auto"><source src="./background_music.mp3" type="audio/mpeg" /></audio>
+      <span class="audio-label">♪ BGM</span>
+      <label class="volume-wrap"><span class="sr-only">Music Volume</span><input type="range" id="musicVolume" min="0" max="1" step="0.05" value="0.45" oninput="setMusicVolume(this.value)" /></label>
+    </aside>
+
+    <footer class="site-footer">
+      <p><strong>Astral Express Data Bank</strong> — Stellaron Hunters Directory (Version 4.7)</p>
+    </footer>
+
+    <script>
+      let activePath = 'all', activeElement = 'all';
+      function setTheme(t) { t === 'dark' ? document.documentElement.removeAttribute('data-theme') : document.documentElement.setAttribute('data-theme', t); localStorage.setItem('hsr-wiki-theme', t); }
+      (function () { const s = localStorage.getItem('hsr-wiki-theme') || 'dark'; document.getElementById('themeSelect').value = s; setTheme(s); })();
+      function toggleFactionsMenu(e) { e.stopPropagation(); const m = document.getElementById('factionsMenu'), b = document.getElementById('factionsBtn'); b.setAttribute('aria-expanded', String(m.classList.toggle('open'))); }
+      document.addEventListener('click', (e) => { if (!document.querySelector('.nav-dropdown')?.contains(e.target)) { document.getElementById('factionsMenu')?.classList.remove('open'); document.getElementById('factionsBtn')?.setAttribute('aria-expanded', 'false'); } });
+      function setPathFilter(p, btn) { activePath = p; document.querySelectorAll('[data-path]').forEach(b => b.classList.remove('active')); btn.classList.add('active'); applyFilters(); }
+      function setElementFilter(el, btn) { activeElement = el; document.querySelectorAll('[data-element]').forEach(b => b.classList.remove('active')); btn.classList.add('active'); applyFilters(); }
+      function applyFilters() {
+        let count = 0;
+        document.querySelectorAll('.char-card').forEach(c => {
+          const show = (activePath === 'all' || c.dataset.path === activePath) && (activeElement === 'all' || c.dataset.element === activeElement);
+          c.style.display = show ? 'flex' : 'none';
+          if (show) count++;
+        });
+        document.getElementById('archiveStatus').textContent = `Showing ${count} Stellaron Hunters playable character(s).`;
+      }
+      const audioEl = document.getElementById('bgMusic'), volumeSlider = document.getElementById('musicVolume');
+      if (audioEl && volumeSlider) {
+        const v = localStorage.getItem('hsr-music-volume') ?? '0.45'; volumeSlider.value = v; audioEl.volume = Number(v);
+        const t = sessionStorage.getItem('hsr-music-time'); if (t) audioEl.addEventListener('loadedmetadata', () => { audioEl.currentTime = Number(t); }, { once: true });
+        const play = () => audioEl.play().catch(() => {}); play();
+        document.addEventListener('pointerdown', play, { once: true }); document.addEventListener('keydown', play, { once: true });
+        window.addEventListener('beforeunload', () => sessionStorage.setItem('hsr-music-time', String(audioEl.currentTime || 0)));
+      }
+      function setMusicVolume(v) { if (audioEl) { audioEl.volume = Number(v); localStorage.setItem('hsr-music-volume', String(v)); } }
+    </script>
+  </body>
+</html>
